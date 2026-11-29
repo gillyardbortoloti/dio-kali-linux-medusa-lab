@@ -166,7 +166,71 @@ Ao final da execução, foi possível validar credenciais ativas no serviço FTP
 
 ![AcessoFTPSucess](images/AcessoFTPSucess.png)
 
-*Figura 14 - Evidencia do acesso ao FTP concluido com as credencias encontradas.*
+*Figura 13 - Evidencia do acesso ao FTP concluido com as credencias encontradas.*
+
+
+---
+
+## Cenário 2 - Aplicação Web DVWA
+
+### Objetivo
+
+Compreender os riscos relacionados à utilização de credenciais fracas e mecanismos de autenticação inadequados em aplicações web.
+
+### Procedimento
+
+Inicialmente foi realizado o acesso à página de autenticação da aplicação DVWA (Damn Vulnerable Web Application) hospedada no ambiente de laboratório. Como etapa de validação, foi efetuada uma tentativa de login utilizando credenciais aleatórias, observando-se que a aplicação retornava uma mensagem de falha na autenticação.
+
+Posteriormente, foram criadas listas simples contendo nomes de usuários e senhas comumente utilizadas em ambientes vulneráveis. Utilizando a ferramenta Medusa no Kali Linux, foi realizado um teste automatizado de autenticação contra a aplicação web em ambiente controlado.
+
+Durante a execução dos testes, foram identificadas credenciais válidas presentes na aplicação, permitindo o acesso à interface administrativa do sistema. Essa atividade demonstrou como o uso de senhas fracas ou previsíveis pode comprometer a segurança de aplicações web.
+
+### Resultados
+
+- Identificação do comportamento da página de autenticação diante de tentativas válidas e inválidas.
+- Validação de credenciais existentes no ambiente de laboratório.
+- Compreensão do funcionamento de testes automatizados de autenticação em aplicações web.
+- Demonstração dos riscos associados ao uso de senhas fracas.
+- Observação da necessidade de mecanismos de proteção contra tentativas repetidas de autenticação.
+
+### Lições Aprendidas
+
+Este cenário permitiu compreender a importância da implementação de políticas de senhas fortes, limitação de tentativas de login, autenticação multifator (MFA) e monitoramento de acessos suspeitos. Também foi possível observar como aplicações vulneráveis podem ser comprometidas quando não possuem controles adequados de segurança.
+
+### Evidências
+
+![DVWA_Falha](images/DVWA_Falha.png)
+
+*Figura 14 - Acesso ao serviço Web DVWA e evidencia da mensagem de falha na autenticação e visualizando o mesmo.*
+
+
+---
+
+![CriarWordListUsersDVWA](images/CriarWordListUsersDVWA.png)
+
+*Figura 15 - Criando a WorldList de usuarios mais comuns para o ataque.*
+
+
+---
+![CriarWordListSenhasDVWA](images/CriarWordListSenhasDVWA.png)
+
+*Figura 16 - Criando a WorldList de senhas mais comuns para o ataque.*
+
+
+---
+
+---
+![BruteForceDVWA](images/BruteForceDVWA.png)
+
+*Figura 17 - Realizando o atque de força bruta com a Meduza, e encontrado diversas credencias compativeis.*
+
+
+---
+
+---
+![AcessoDVWASucesso](images/AcessoDVWASucesso.png)
+
+*Figura 18 - Usando as credenciais encontradas, acessamos com sucesso o serviço WEB do DVWA.*
 
 
 ---
