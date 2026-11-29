@@ -101,7 +101,7 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 ![Validando portas aberta com nmap](images/Ping_IP_Meta-kali.png)
 
-*Figura 8 - Validando portpas abertas no alvo de Ataque com o Nmap.*
+*Figura 9 - Validando portas abertas no alvo de Ataque com o Nmap.*
 
 
 ---
@@ -114,4 +114,33 @@ Avaliar a robustez das credenciais em um serviço FTP vulnerável.
 
 ### Procedimento
 
+Inicialmente foi realizada a identificação dos serviços disponíveis na máquina vulnerável Metasploitable 2, permitindo verificar a exposição do serviço FTP para utilização no laboratório.
+
+Após a identificação do serviço, foi criada uma wordlist simples contendo combinações de usuários e senhas comumente utilizadas em ambientes vulneráveis e cenários de treinamento. O objetivo desta etapa foi demonstrar como credenciais fracas ou previsíveis podem representar um risco para a segurança dos sistemas.
+
+Em seguida, foi utilizada a ferramenta Medusa, presente no Kali Linux, para automatizar tentativas de autenticação contra o serviço FTP disponibilizado pela máquina alvo. O teste foi realizado exclusivamente em ambiente controlado de laboratório, com autorização para fins educacionais.
+
+Ao final da execução, foi possível validar credenciais ativas no serviço FTP e confirmar o acesso ao sistema de forma autorizada, demonstrando a importância da adoção de políticas robustas de senhas e mecanismos de proteção contra tentativas de autenticação automatizadas.
+
+
+### Resultados
+
+ Identificação do serviço FTP ativo na máquina Metasploitable 2.
+- Criação de uma wordlist personalizada para os testes de autenticação.
+- Validação de credenciais existentes no ambiente de laboratório.
+- Confirmação do acesso ao serviço FTP utilizando credenciais válidas.
+- Compreensão dos riscos associados ao uso de senhas fracas ou previsíveis.
+- Análise da importância de controles de segurança para mitigação de ataques de força bruta.
+
+### Evidências
+
+
+![CriarArquivoUsersFTP](images/CriarArquivoUsersFTP.png)
+
+*Figura 10 - Apos a verificação da porta 21(FTP) estar aberta, crio a World List de Usuarios mais comuns.*
+
+
+![Criar WordListSenhasFTP](images/CriarWordListSenhasFTP.png)
+
+*Figura 10 - Apos a verificação da porta 21(FTP) estar aberta, crio a World List de Usuarios mais comuns.*
 
