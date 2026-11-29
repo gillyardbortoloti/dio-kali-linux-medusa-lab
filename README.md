@@ -1,7 +1,7 @@
 # dio-kali-linux-medusa-lab
 Desafio pratico sobre o curso:  Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux
 
-# Desafio DIO - Kali Linux e Medusa
+# 🔐 Desafio DIO - Kali Linux e Medusa
 
 ## Sobre o Projeto
 
