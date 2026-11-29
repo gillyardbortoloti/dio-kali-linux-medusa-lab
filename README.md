@@ -46,9 +46,12 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 ![Figura 1 - Criação da máquina virtual](images/Virtualbox.png)
 
+---
+
 
 *Figura 1 - Criação da máquina virtual Kali Linux.*
 
+---
 
 ### Configuração da VM
 
@@ -56,6 +59,7 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 *Figura 2 - Configuração de rede da máquina virtual.*
 
+---
 
 ### Criação do Usuário
 
@@ -63,6 +67,7 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 *Figura 3 - Usuário criado durante a instalação.*
 
+---
 
 ### Configuração da Rede
 
@@ -70,6 +75,7 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 *Figura 4 - Configuração IP da máquina Kali Linux.*
 
+---
 
 
 
@@ -83,16 +89,19 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 *Figura 5 - Criação da VM do MetaSploitable.*
 
-
+---
 ![Configuração Host_only](images/Host-only_Metas.png)
 
 *Figura 6 - Configuração do Host Only da VM.*
 
+---
 
 ![Validado o IP](images/Metas_IP_Config.png)
 
 *Figura 7 - Validado o IP.*
 
+---
+---
 
 ![Validado o IP](images/Ping_IP_Meta-kali.png)
 
@@ -139,8 +148,25 @@ Ao final da execução, foi possível validar credenciais ativas no serviço FTP
 
 *Figura 10 - Apos a verificação da porta 21(FTP) estar aberta, crio a World List de Usuarios mais comuns.*
 
+---
 
 ![Criar WordListSenhasFTP](images/CriarWordListSenhasFTP.png)
 
-*Figura 10 - Apos a verificação da porta 21(FTP) estar aberta, crio a World List de Usuarios mais comuns.*
+*Figura 11 - Apos a verificação da porta 21(FTP) estar aberta, crio a World List de Senhas mais comuns.*
 
+
+---
+
+![BruteForceFTP](images/BruteForceFTP.png)
+
+*Figura 12 - Realizando o comando de ataque de força bruta na serviço de FTB usando a Medusa e encontrando Login com sucesso.*
+
+
+---
+
+![AcessoFTPSucess](images/AcessoFTPSucess.png)
+
+*Figura 14 - Evidencia do acesso ao FTP concluido com as credencias encontradas.*
+
+
+---
