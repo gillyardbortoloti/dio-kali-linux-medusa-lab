@@ -54,7 +54,7 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 ![Configuração da VM](images/ConfigRedeVM.png)
 
-*Figura 4 - Configuração de rede da máquina virtual.*
+*Figura 2 - Configuração de rede da máquina virtual.*
 
 
 ### Criação do Usuário
@@ -68,4 +68,11 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 ![Configuração da Rede](images/IP_VM_Kali.png)
 
-*Figura 2 - Configuração IP da máquina Kali Linux.*
+*Figura 4 - Configuração IP da máquina Kali Linux.*
+
+
+### Metasploitable 2
+
+- Configuração Host-Only
+- Validação da conectividade
+
