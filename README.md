@@ -41,3 +41,8 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 - Atualização do sistema
 - Instalação das ferramentas necessárias
 - Configuração da interface de rede
+
+### Criação da Máquina Virtual
+
+images/Virtualbox.png
+*Figura 1 - Criação da máquina virtual Kali Linux.*
