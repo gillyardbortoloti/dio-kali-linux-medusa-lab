@@ -44,5 +44,28 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 
 ### Criação da Máquina Virtual
 
-images/Virtualbox.png
+![Figura 1 - Criação da máquina virtual](images/Virtualbox.png)
+
+
 *Figura 1 - Criação da máquina virtual Kali Linux.*
+
+
+### Configuração da VM
+
+![Configuração da VM](images/ConfigRedeVM.png)
+
+*Figura 4 - Configuração de rede da máquina virtual.*
+
+
+### Criação do Usuário
+
+![Usuário criado](images/UserCriado.png)
+
+*Figura 3 - Usuário criado durante a instalação.*
+
+
+### Configuração da Rede
+
+![Configuração da Rede](images/IP_VM_Kali.png)
+
+*Figura 2 - Configuração IP da máquina Kali Linux.*
