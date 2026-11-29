@@ -94,5 +94,19 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 *Figura 7 - Validado o IP.*
 
 
+![Validado o IP](images/Metas_IP_Config.png)
+
+*Figura 8 - Validado o IP na VM do Kali Linux.*
+
+
+---
+
+## Cenário 1 - Auditoria de FTP
+
+### Objetivo
+
+Avaliar a robustez das credenciais em um serviço FTP vulnerável.
+
+### Procedimento
 
 
