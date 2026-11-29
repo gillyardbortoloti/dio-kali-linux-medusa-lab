@@ -71,8 +71,28 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 *Figura 4 - Configuração IP da máquina Kali Linux.*
 
 
+
+
 ### Metasploitable 2
 
 - Configuração Host-Only
 - Validação da conectividade
+
+
+![Criado a VM](images/VM_Metas.png)
+
+*Figura 5 - Criação da VM do MetaSploitable.*
+
+
+![Configuração Host_only](images/Host-only_Metas.png)
+
+*Figura 6 - Configuração do Host Only da VM.*
+
+
+![Validado o IP](images/Metas_IP_Config.png)
+
+*Figura 7 - Validado o IP.*
+
+
+
 
