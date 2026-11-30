@@ -108,7 +108,7 @@ O objetivo foi compreender o funcionamento de ataques de força bruta, validar v
 *Figura 8 - Validado o IP na VM do Kali Linux.*
 
 
-![Validando portas aberta com nmap](PortasAbertas_VM_Meta.png)
+![Validando portas aberta com nmap](PortasAbertasVMMeta.png)
 
 *Figura 9 - Validando portas abertas no alvo de Ataque com o Nmap.*
 
